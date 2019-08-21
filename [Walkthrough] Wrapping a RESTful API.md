@@ -1,5 +1,3 @@
-# Walkthrough - Wrapping a RESTful API
-
 This guide is going to walk you through the creation of a very simple REST API wrapper using
 ReqRest. To be specific, we are going to build an API Client for the `TodoItem` resource of the
 [JSON Placeholder API](https://jsonplaceholder.typicode.com), i.e. the
