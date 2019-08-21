@@ -1,4 +1,4 @@
-# Walkthrough - Wrapping a REST API
+# Walkthrough - Wrapping a RESTful API
 
 This guide is going to walk you through the creation of a very simple REST API wrapper using
 ReqRest. To be specific, we are going to build an API Client for the `TodoItem` resource of the
@@ -189,7 +189,7 @@ var todosResource = await client.Todos().Get().FetchResourceAsync();
 
 todosResource.Match(
     todoItems => Console.WriteLine($"There are {todoItems.Count} todo items!"),
-    ()        => Console.WriteLine($"No items received...")
+    ()        => Console.WriteLine($"Received a status code other than 200...")
 );
 ```
 
