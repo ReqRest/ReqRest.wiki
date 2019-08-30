@@ -199,8 +199,8 @@ public class TodoInterface : RestInterface
 
     private readonly int _id;
 
-    public TodoInterface(RestClient RestClient, int id)
-        : base(RestClient)
+    public TodoInterface(RestClient restClient, int id)
+        : base(restClient)
     {
         _id = id;
     }
